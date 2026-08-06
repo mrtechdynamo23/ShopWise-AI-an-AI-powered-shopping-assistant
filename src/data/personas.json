@@ -1,0 +1,148 @@
+[
+  {
+    "id": "CUST-001",
+    "name": "Priya Sharma",
+    "segment": "premium_loyalist",
+    "stated_preferences": [
+      { "type": "dietary", "value": "organic", "timestamp": "2026-07-01T10:00:00Z" },
+      { "type": "category", "value": "groceries", "timestamp": "2026-07-05T14:30:00Z" },
+      { "type": "brand_affinity", "value": "premium", "timestamp": "2026-07-10T09:15:00Z" }
+    ],
+    "purchase_history": [
+      { "product_id": "GROC-002", "quantity": 2, "price_paid": 44900, "used_discount": 0, "purchased_at": "2026-06-15T11:00:00Z" },
+      { "product_id": "GROC-005", "quantity": 1, "price_paid": 149900, "used_discount": 0, "purchased_at": "2026-06-20T16:00:00Z" },
+      { "product_id": "GROC-008", "quantity": 1, "price_paid": 89900, "used_discount": 0, "purchased_at": "2026-07-01T12:00:00Z" },
+      { "product_id": "GROC-009", "quantity": 1, "price_paid": 54900, "used_discount": 0, "purchased_at": "2026-07-15T10:30:00Z" },
+      { "product_id": "FASH-016", "quantity": 1, "price_paid": 499900, "used_discount": 0, "purchased_at": "2026-07-20T14:00:00Z" }
+    ]
+  },
+  {
+    "id": "CUST-002",
+    "name": "Rahul Verma",
+    "segment": "deal_seeker",
+    "stated_preferences": [
+      { "type": "price_sensitivity", "value": "budget", "timestamp": "2026-07-01T08:00:00Z" },
+      { "type": "category", "value": "electronics", "timestamp": "2026-07-02T10:00:00Z" }
+    ],
+    "purchase_history": [
+      { "product_id": "ELEC-008", "quantity": 1, "price_paid": 143900, "used_discount": 1, "purchased_at": "2026-05-10T09:00:00Z" },
+      { "product_id": "ELEC-015", "quantity": 1, "price_paid": 159900, "used_discount": 1, "purchased_at": "2026-06-01T13:00:00Z" },
+      { "product_id": "GENR-011", "quantity": 2, "price_paid": 31900, "used_discount": 1, "purchased_at": "2026-06-15T11:00:00Z" },
+      { "product_id": "ELEC-018", "quantity": 1, "price_paid": 143900, "used_discount": 1, "purchased_at": "2026-07-10T15:00:00Z" }
+    ]
+  },
+  {
+    "id": "CUST-003",
+    "name": "Ananya Patel",
+    "segment": "premium_loyalist",
+    "stated_preferences": [
+      { "type": "style", "value": "minimalist", "timestamp": "2026-06-20T12:00:00Z" },
+      { "type": "category", "value": "fashion", "timestamp": "2026-06-25T10:00:00Z" },
+      { "type": "material", "value": "natural-fabrics", "timestamp": "2026-07-05T09:00:00Z" }
+    ],
+    "purchase_history": [
+      { "product_id": "FASH-003", "quantity": 1, "price_paid": 149900, "used_discount": 0, "purchased_at": "2026-06-10T11:00:00Z" },
+      { "product_id": "FASH-005", "quantity": 1, "price_paid": 199900, "used_discount": 0, "purchased_at": "2026-06-25T14:00:00Z" },
+      { "product_id": "FASH-017", "quantity": 1, "price_paid": 399900, "used_discount": 0, "purchased_at": "2026-07-05T10:00:00Z" },
+      { "product_id": "FASH-014", "quantity": 1, "price_paid": 89900, "used_discount": 0, "purchased_at": "2026-07-20T16:00:00Z" },
+      { "product_id": "GENR-005", "quantity": 1, "price_paid": 149900, "used_discount": 0, "purchased_at": "2026-07-25T09:30:00Z" }
+    ]
+  },
+  {
+    "id": "CUST-004",
+    "name": "Vikram Singh",
+    "segment": "new_customer",
+    "stated_preferences": [
+      { "type": "category", "value": "electronics", "timestamp": "2026-08-01T10:00:00Z" }
+    ],
+    "purchase_history": [
+      { "product_id": "ELEC-002", "quantity": 1, "price_paid": 249900, "used_discount": 0, "purchased_at": "2026-07-28T12:00:00Z" }
+    ]
+  },
+  {
+    "id": "CUST-005",
+    "name": "Sneha Reddy",
+    "segment": "deal_seeker",
+    "stated_preferences": [
+      { "type": "dietary", "value": "vegan", "timestamp": "2026-06-15T10:00:00Z" },
+      { "type": "lifestyle", "value": "fitness", "timestamp": "2026-06-20T08:00:00Z" },
+      { "type": "price_sensitivity", "value": "budget", "timestamp": "2026-07-01T09:00:00Z" }
+    ],
+    "purchase_history": [
+      { "product_id": "GROC-010", "quantity": 2, "price_paid": 27900, "used_discount": 1, "purchased_at": "2026-05-20T10:00:00Z" },
+      { "product_id": "GROC-015", "quantity": 1, "price_paid": 35900, "used_discount": 1, "purchased_at": "2026-06-01T12:00:00Z" },
+      { "product_id": "GENR-007", "quantity": 1, "price_paid": 55900, "used_discount": 1, "purchased_at": "2026-06-15T14:00:00Z" },
+      { "product_id": "GROC-017", "quantity": 1, "price_paid": 31900, "used_discount": 1, "purchased_at": "2026-07-05T11:00:00Z" },
+      { "product_id": "GENR-004", "quantity": 1, "price_paid": 143900, "used_discount": 1, "purchased_at": "2026-07-20T09:00:00Z" }
+    ]
+  },
+  {
+    "id": "CUST-006",
+    "name": "Arjun Mehta",
+    "segment": "premium_loyalist",
+    "stated_preferences": [
+      { "type": "category", "value": "electronics", "timestamp": "2026-06-01T10:00:00Z" },
+      { "type": "use_case", "value": "work-from-home", "timestamp": "2026-06-10T12:00:00Z" }
+    ],
+    "purchase_history": [
+      { "product_id": "ELEC-003", "quantity": 1, "price_paid": 3499900, "used_discount": 0, "purchased_at": "2026-06-05T10:00:00Z" },
+      { "product_id": "ELEC-004", "quantity": 1, "price_paid": 799900, "used_discount": 0, "purchased_at": "2026-06-15T14:00:00Z" },
+      { "product_id": "ELEC-017", "quantity": 1, "price_paid": 349900, "used_discount": 0, "purchased_at": "2026-07-01T11:00:00Z" },
+      { "product_id": "GENR-016", "quantity": 1, "price_paid": 149900, "used_discount": 0, "purchased_at": "2026-07-10T09:00:00Z" },
+      { "product_id": "ELEC-012", "quantity": 1, "price_paid": 249900, "used_discount": 0, "purchased_at": "2026-07-25T16:00:00Z" }
+    ]
+  },
+  {
+    "id": "CUST-007",
+    "name": "Meera Iyer",
+    "segment": "new_customer",
+    "stated_preferences": [
+      { "type": "category", "value": "general", "timestamp": "2026-08-01T11:00:00Z" },
+      { "type": "interest", "value": "home-decor", "timestamp": "2026-08-02T10:00:00Z" }
+    ],
+    "purchase_history": []
+  },
+  {
+    "id": "CUST-008",
+    "name": "Karthik Nair",
+    "segment": "deal_seeker",
+    "stated_preferences": [
+      { "type": "category", "value": "fashion", "timestamp": "2026-06-01T10:00:00Z" },
+      { "type": "style", "value": "casual", "timestamp": "2026-06-10T12:00:00Z" },
+      { "type": "price_sensitivity", "value": "budget", "timestamp": "2026-06-15T09:00:00Z" }
+    ],
+    "purchase_history": [
+      { "product_id": "FASH-009", "quantity": 2, "price_paid": 79900, "used_discount": 1, "purchased_at": "2026-05-15T10:00:00Z" },
+      { "product_id": "FASH-011", "quantity": 1, "price_paid": 47900, "used_discount": 1, "purchased_at": "2026-06-01T14:00:00Z" },
+      { "product_id": "FASH-007", "quantity": 1, "price_paid": 63900, "used_discount": 1, "purchased_at": "2026-06-20T11:00:00Z" },
+      { "product_id": "FASH-006", "quantity": 1, "price_paid": 199900, "used_discount": 0, "purchased_at": "2026-07-05T16:00:00Z" }
+    ]
+  },
+  {
+    "id": "CUST-009",
+    "name": "Divya Chopra",
+    "segment": "premium_loyalist",
+    "stated_preferences": [
+      { "type": "interest", "value": "wellness", "timestamp": "2026-06-01T10:00:00Z" },
+      { "type": "dietary", "value": "organic", "timestamp": "2026-06-10T12:00:00Z" },
+      { "type": "lifestyle", "value": "yoga", "timestamp": "2026-06-20T09:00:00Z" }
+    ],
+    "purchase_history": [
+      { "product_id": "GENR-004", "quantity": 1, "price_paid": 179900, "used_discount": 0, "purchased_at": "2026-06-05T10:00:00Z" },
+      { "product_id": "GENR-008", "quantity": 1, "price_paid": 129900, "used_discount": 0, "purchased_at": "2026-06-15T14:00:00Z" },
+      { "product_id": "GROC-014", "quantity": 2, "price_paid": 19900, "used_discount": 0, "purchased_at": "2026-07-01T11:00:00Z" },
+      { "product_id": "GROC-007", "quantity": 1, "price_paid": 39900, "used_discount": 0, "purchased_at": "2026-07-10T09:00:00Z" },
+      { "product_id": "GENR-003", "quantity": 1, "price_paid": 69900, "used_discount": 0, "purchased_at": "2026-07-20T16:00:00Z" },
+      { "product_id": "GROC-009", "quantity": 1, "price_paid": 54900, "used_discount": 0, "purchased_at": "2026-07-28T10:00:00Z" }
+    ]
+  },
+  {
+    "id": "CUST-010",
+    "name": "Rohan Gupta",
+    "segment": "new_customer",
+    "stated_preferences": [],
+    "purchase_history": [
+      { "product_id": "GENR-006", "quantity": 1, "price_paid": 49900, "used_discount": 0, "purchased_at": "2026-07-30T12:00:00Z" }
+    ]
+  }
+]

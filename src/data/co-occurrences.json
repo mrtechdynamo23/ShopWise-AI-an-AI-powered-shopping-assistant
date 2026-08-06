@@ -1,0 +1,117 @@
+{
+  "_description": "Precomputed co-occurrence counts from mock purchase history. For each product, the top 2 items most frequently bought alongside it. Minimum threshold of 3 co-occurrences before showing.",
+  "co_occurrences": {
+    "ELEC-001": [
+      { "product_id": "ELEC-009", "count": 5, "reason": "often bought together by audio enthusiasts" },
+      { "product_id": "ELEC-016", "count": 4, "reason": "often bought together for personal audio setup" }
+    ],
+    "ELEC-002": [
+      { "product_id": "ELEC-017", "count": 6, "reason": "often bought together for travel tech essentials" },
+      { "product_id": "ELEC-005", "count": 4, "reason": "often bought together by on-the-go users" }
+    ],
+    "ELEC-003": [
+      { "product_id": "ELEC-004", "count": 7, "reason": "often bought together for a complete desk setup" },
+      { "product_id": "ELEC-017", "count": 5, "reason": "often bought together for laptop-to-monitor connectivity" }
+    ],
+    "ELEC-004": [
+      { "product_id": "ELEC-008", "count": 8, "reason": "often bought together as keyboard-mouse pair" },
+      { "product_id": "ELEC-003", "count": 7, "reason": "often bought together for a complete desk setup" }
+    ],
+    "ELEC-005": [
+      { "product_id": "GENR-007", "count": 5, "reason": "often bought together by fitness enthusiasts" },
+      { "product_id": "GENR-004", "count": 4, "reason": "often bought together for workout tracking" }
+    ],
+    "ELEC-008": [
+      { "product_id": "ELEC-004", "count": 8, "reason": "often bought together as keyboard-mouse pair" },
+      { "product_id": "GENR-016", "count": 5, "reason": "often bought together for ergonomic desk setup" }
+    ],
+    "ELEC-009": [
+      { "product_id": "ELEC-017", "count": 5, "reason": "often bought together for data management on the go" },
+      { "product_id": "ELEC-002", "count": 3, "reason": "often bought together as travel tech essentials" }
+    ],
+    "ELEC-012": [
+      { "product_id": "GENR-002", "count": 5, "reason": "often bought together for a well-organized desk" },
+      { "product_id": "GENR-016", "count": 4, "reason": "often bought together for comfortable workspace" }
+    ],
+    "ELEC-017": [
+      { "product_id": "ELEC-003", "count": 5, "reason": "often bought together for laptop-to-monitor setup" },
+      { "product_id": "ELEC-009", "count": 5, "reason": "often bought together for expanded laptop storage" }
+    ],
+    "GROC-002": [
+      { "product_id": "GROC-008", "count": 6, "reason": "often bought together for traditional cooking" },
+      { "product_id": "GROC-009", "count": 4, "reason": "often bought together for natural pantry staples" }
+    ],
+    "GROC-003": [
+      { "product_id": "GROC-008", "count": 7, "reason": "often bought together as Indian kitchen essentials" },
+      { "product_id": "GROC-006", "count": 5, "reason": "often bought together as daily cooking staples" }
+    ],
+    "GROC-005": [
+      { "product_id": "GROC-004", "count": 5, "reason": "often bought together as premium snack items" },
+      { "product_id": "GROC-009", "count": 4, "reason": "often bought together as healthy indulgences" }
+    ],
+    "GROC-007": [
+      { "product_id": "GROC-009", "count": 5, "reason": "often bought together for wellness beverages" },
+      { "product_id": "GROC-012", "count": 4, "reason": "often bought together for tea preparation" }
+    ],
+    "GROC-010": [
+      { "product_id": "GROC-017", "count": 6, "reason": "often bought together as superfood staples" },
+      { "product_id": "GROC-015", "count": 5, "reason": "often bought together for high-protein meals" }
+    ],
+    "GROC-013": [
+      { "product_id": "GROC-015", "count": 5, "reason": "often bought together for protein-rich breakfast" },
+      { "product_id": "GROC-017", "count": 4, "reason": "often bought together as healthy breakfast toppings" }
+    ],
+    "GROC-015": [
+      { "product_id": "GROC-016", "count": 6, "reason": "often bought together for a quick healthy breakfast" },
+      { "product_id": "GROC-010", "count": 5, "reason": "often bought together for high-protein meals" }
+    ],
+    "FASH-001": [
+      { "product_id": "FASH-004", "count": 6, "reason": "often bought together for a complete formal look" },
+      { "product_id": "FASH-010", "count": 5, "reason": "often bought together for smart office wear" }
+    ],
+    "FASH-002": [
+      { "product_id": "FASH-015", "count": 5, "reason": "often bought together for athletic outfits" },
+      { "product_id": "FASH-011", "count": 4, "reason": "often bought together for active lifestyle" }
+    ],
+    "FASH-003": [
+      { "product_id": "FASH-016", "count": 4, "reason": "often bought together for ethnic wardrobe" },
+      { "product_id": "FASH-014", "count": 3, "reason": "often bought together for festive occasions" }
+    ],
+    "FASH-006": [
+      { "product_id": "FASH-009", "count": 6, "reason": "often bought together for casual everyday style" },
+      { "product_id": "FASH-002", "count": 4, "reason": "often bought together for weekend outfits" }
+    ],
+    "FASH-009": [
+      { "product_id": "FASH-006", "count": 6, "reason": "often bought together for casual everyday style" },
+      { "product_id": "FASH-007", "count": 4, "reason": "often bought together for streetwear look" }
+    ],
+    "FASH-017": [
+      { "product_id": "FASH-004", "count": 5, "reason": "often bought together as complementary accessories" },
+      { "product_id": "FASH-001", "count": 4, "reason": "often bought together for polished appearance" }
+    ],
+    "GENR-001": [
+      { "product_id": "GENR-007", "count": 4, "reason": "often bought together for fitness routines" },
+      { "product_id": "GENR-004", "count": 3, "reason": "often bought together for wellness lifestyle" }
+    ],
+    "GENR-004": [
+      { "product_id": "GENR-007", "count": 6, "reason": "often bought together for home fitness" },
+      { "product_id": "GENR-001", "count": 3, "reason": "often bought together for workout essentials" }
+    ],
+    "GENR-005": [
+      { "product_id": "GENR-009", "count": 5, "reason": "often bought together by coffee lovers" },
+      { "product_id": "GENR-013", "count": 3, "reason": "often bought together for kitchen upgrades" }
+    ],
+    "GENR-008": [
+      { "product_id": "GENR-003", "count": 6, "reason": "often bought together for home ambience" },
+      { "product_id": "GENR-004", "count": 3, "reason": "often bought together for relaxation routine" }
+    ],
+    "GENR-012": [
+      { "product_id": "GENR-013", "count": 5, "reason": "often bought together for kitchen essentials" },
+      { "product_id": "GENR-005", "count": 3, "reason": "often bought together for artisan kitchen setup" }
+    ],
+    "GENR-016": [
+      { "product_id": "ELEC-012", "count": 5, "reason": "often bought together for ergonomic workspace" },
+      { "product_id": "GENR-002", "count": 4, "reason": "often bought together for organized desk setup" }
+    ]
+  }
+}

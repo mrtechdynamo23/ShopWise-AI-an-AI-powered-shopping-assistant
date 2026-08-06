@@ -1,0 +1,25 @@
+{
+  "name": "shopwise-ai",
+  "version": "1.0.0",
+  "description": "Agentic hyper-personalized shopping assistant — Hexaware Mavericks Designathon",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "seed": "node src/db/init.js",
+    "generate-embeddings": "node scripts/generate-embeddings.js",
+    "setup": "npm install && node src/db/init.js && node scripts/generate-embeddings.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@google/generative-ai": "^0.24.0",
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.0",
+    "uuid": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

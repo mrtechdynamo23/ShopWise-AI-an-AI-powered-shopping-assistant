@@ -1,0 +1,1544 @@
+[
+  {
+    "id": "ELEC-001",
+    "category": "electronics",
+    "name": "ProSound Wireless Headphones",
+    "description": "Premium over-ear wireless headphones with active noise cancellation, 40-hour battery life, and Hi-Res Audio support. Features plush memory foam ear cushions and a foldable design for portability.",
+    "price": 499900,
+    "tags": [
+      "headphones",
+      "wireless",
+      "noise-cancelling",
+      "bluetooth",
+      "audio",
+      "premium"
+    ],
+    "attributes": {
+      "battery_life_hours": 40,
+      "connectivity": "Bluetooth 5.3",
+      "driver_size_mm": 40
+    },
+    "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.6
+  },
+  {
+    "id": "ELEC-002",
+    "category": "electronics",
+    "name": "SwiftCharge 20000mAh Power Bank",
+    "description": "High-capacity portable charger with 65W fast charging, dual USB-C ports, and LED display. Charges a smartphone up to 4 times on a single charge.",
+    "price": 249900,
+    "tags": [
+      "power-bank",
+      "charger",
+      "portable",
+      "fast-charging",
+      "usb-c",
+      "travel"
+    ],
+    "attributes": {
+      "capacity_mah": 20000,
+      "max_output_watts": 65,
+      "ports": 3
+    },
+    "image_url": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "ELEC-003",
+    "category": "electronics",
+    "name": "ClearView 27\" 4K Monitor",
+    "description": "Professional-grade 27-inch 4K IPS monitor with 99% sRGB color accuracy, USB-C hub, and adjustable ergonomic stand. Ideal for creative work and productivity.",
+    "price": 3499900,
+    "tags": [
+      "monitor",
+      "4k",
+      "display",
+      "usb-c",
+      "professional",
+      "ips"
+    ],
+    "attributes": {
+      "screen_size_inches": 27,
+      "resolution": "3840x2160",
+      "panel_type": "IPS",
+      "refresh_rate_hz": 60
+    },
+    "image_url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.7
+  },
+  {
+    "id": "ELEC-004",
+    "category": "electronics",
+    "name": "MechType Pro Mechanical Keyboard",
+    "description": "Compact 75% mechanical keyboard with hot-swappable switches, RGB backlighting, wireless tri-mode connectivity, and PBT keycaps. Satisfying tactile typing experience.",
+    "price": 799900,
+    "tags": [
+      "keyboard",
+      "mechanical",
+      "wireless",
+      "rgb",
+      "gaming",
+      "typing"
+    ],
+    "attributes": {
+      "switch_type": "tactile",
+      "layout": "75%",
+      "connectivity": "tri-mode",
+      "battery_life_hours": 200
+    },
+    "image_url": "https://images.unsplash.com/photo-1595044426077-d36d9236d54a?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "ELEC-005",
+    "category": "electronics",
+    "name": "SmartFit Band Pro",
+    "description": "Advanced fitness tracker with AMOLED display, heart rate monitoring, SpO2 sensor, GPS tracking, and 14-day battery life. Tracks 100+ workout modes and sleep quality.",
+    "price": 349900,
+    "tags": [
+      "fitness",
+      "tracker",
+      "smartwatch",
+      "health",
+      "gps",
+      "wearable"
+    ],
+    "attributes": {
+      "battery_life_days": 14,
+      "display_type": "AMOLED",
+      "water_resistance": "5ATM"
+    },
+    "image_url": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "ELEC-006",
+    "category": "electronics",
+    "name": "BoomBox Mini Bluetooth Speaker",
+    "description": "Ultra-portable waterproof Bluetooth speaker with 360-degree sound, 12-hour battery, and built-in microphone. Perfect for outdoor adventures and pool parties.",
+    "price": 299900,
+    "tags": [
+      "speaker",
+      "bluetooth",
+      "portable",
+      "waterproof",
+      "outdoor",
+      "audio"
+    ],
+    "attributes": {
+      "battery_life_hours": 12,
+      "water_resistance": "IP67",
+      "output_watts": 20
+    },
+    "image_url": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "ELEC-007",
+    "category": "electronics",
+    "name": "QuickSnap Action Camera",
+    "description": "Compact 4K action camera with electronic image stabilization, waterproof housing, wide-angle lens, and voice control. Captures stunning adventure footage.",
+    "price": 1999900,
+    "tags": [
+      "camera",
+      "action",
+      "4k",
+      "waterproof",
+      "adventure",
+      "video"
+    ],
+    "attributes": {
+      "resolution": "4K60fps",
+      "water_resistance": "10m",
+      "stabilization": "EIS"
+    },
+    "image_url": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.2
+  },
+  {
+    "id": "ELEC-008",
+    "category": "electronics",
+    "name": "ErgoGlide Wireless Mouse",
+    "description": "Ergonomic vertical wireless mouse with adjustable DPI, silent clicks, and rechargeable battery. Reduces wrist strain during long work sessions.",
+    "price": 179900,
+    "tags": [
+      "mouse",
+      "wireless",
+      "ergonomic",
+      "office",
+      "silent",
+      "rechargeable"
+    ],
+    "attributes": {
+      "dpi_max": 4000,
+      "battery_life_months": 3,
+      "connectivity": "2.4GHz + Bluetooth"
+    },
+    "image_url": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "ELEC-009",
+    "category": "electronics",
+    "name": "DataVault 1TB Portable SSD",
+    "description": "Ultra-fast portable solid-state drive with 1050 MB/s read speed, shock-resistant aluminum casing, and hardware encryption. Fits in your pocket.",
+    "price": 899900,
+    "tags": [
+      "storage",
+      "ssd",
+      "portable",
+      "fast",
+      "backup",
+      "data"
+    ],
+    "attributes": {
+      "capacity_gb": 1000,
+      "read_speed_mbps": 1050,
+      "interface": "USB 3.2 Gen 2"
+    },
+    "image_url": "https://images.unsplash.com/photo-1597848212624-a19eb35e2651?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.7
+  },
+  {
+    "id": "ELEC-010",
+    "category": "electronics",
+    "name": "PixelPad 10\" Drawing Tablet",
+    "description": "Digital drawing tablet with 10-inch active area, 8192 pressure levels, battery-free stylus, and customizable express keys. Compatible with all major design software.",
+    "price": 599900,
+    "tags": [
+      "tablet",
+      "drawing",
+      "digital-art",
+      "stylus",
+      "creative",
+      "design"
+    ],
+    "attributes": {
+      "active_area_inches": 10,
+      "pressure_levels": 8192,
+      "tilt_support": true
+    },
+    "image_url": "https://images.unsplash.com/photo-1626785774573-4b799315bb28?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "ELEC-011",
+    "category": "electronics",
+    "name": "StreamCast HD Webcam",
+    "description": "Full HD 1080p webcam with auto-focus, ring light, noise-reducing microphone, and privacy shutter. Ideal for video calls and streaming.",
+    "price": 349900,
+    "tags": [
+      "webcam",
+      "streaming",
+      "video-call",
+      "1080p",
+      "remote-work",
+      "camera"
+    ],
+    "attributes": {
+      "resolution": "1080p30fps",
+      "field_of_view": "78°",
+      "auto_focus": true
+    },
+    "image_url": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.1
+  },
+  {
+    "id": "ELEC-012",
+    "category": "electronics",
+    "name": "NightOwl LED Desk Lamp",
+    "description": "Smart LED desk lamp with adjustable color temperature, brightness levels, USB charging port, and touch controls. Eye-care technology reduces blue light strain.",
+    "price": 249900,
+    "tags": [
+      "lamp",
+      "led",
+      "desk",
+      "smart",
+      "usb",
+      "eye-care"
+    ],
+    "attributes": {
+      "color_temperatures": 5,
+      "brightness_levels": 10,
+      "usb_charging": true
+    },
+    "image_url": "https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "ELEC-013",
+    "category": "electronics",
+    "name": "PureAir Mini Purifier",
+    "description": "Compact desktop air purifier with HEPA filter, activated carbon layer, and ultra-quiet operation. Covers up to 200 sq ft, perfect for home offices.",
+    "price": 449900,
+    "tags": [
+      "air-purifier",
+      "hepa",
+      "health",
+      "home-office",
+      "quiet",
+      "compact"
+    ],
+    "attributes": {
+      "coverage_sqft": 200,
+      "filter_type": "HEPA + Carbon",
+      "noise_db": 25
+    },
+    "image_url": "https://images.unsplash.com/photo-1584820927498-cad076f68b53?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.2
+  },
+  {
+    "id": "ELEC-014",
+    "category": "electronics",
+    "name": "GamePad X Wireless Controller",
+    "description": "Professional wireless gaming controller with Hall-effect triggers, customizable buttons, vibration feedback, and 30-hour battery. Compatible with PC, mobile, and console.",
+    "price": 399900,
+    "tags": [
+      "controller",
+      "gaming",
+      "wireless",
+      "gamepad",
+      "console",
+      "pc"
+    ],
+    "attributes": {
+      "battery_life_hours": 30,
+      "connectivity": "Bluetooth + 2.4GHz",
+      "platform": "multi"
+    },
+    "image_url": "https://images.unsplash.com/photo-1600080972464-8e5f35f63d08?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "ELEC-015",
+    "category": "electronics",
+    "name": "EchoLink Smart Plug 4-Pack",
+    "description": "Wi-Fi smart plugs with energy monitoring, voice assistant compatibility, scheduling, and away mode. Control any appliance from your phone.",
+    "price": 199900,
+    "tags": [
+      "smart-home",
+      "plug",
+      "wifi",
+      "automation",
+      "energy",
+      "voice-control"
+    ],
+    "attributes": {
+      "pack_size": 4,
+      "max_load_watts": 1800,
+      "energy_monitoring": true
+    },
+    "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "ELEC-016",
+    "category": "electronics",
+    "name": "ZenBuds Sleep Earbuds",
+    "description": "Ultra-comfortable in-ear sleep earbuds with passive noise isolation, soothing soundscapes, and 10-hour battery. Designed to stay in place all night.",
+    "price": 299900,
+    "tags": [
+      "earbuds",
+      "sleep",
+      "wellness",
+      "noise-isolation",
+      "comfort",
+      "audio"
+    ],
+    "attributes": {
+      "battery_life_hours": 10,
+      "noise_isolation": "passive",
+      "weight_grams": 2.5
+    },
+    "image_url": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+    "rating": 4
+  },
+  {
+    "id": "ELEC-017",
+    "category": "electronics",
+    "name": "TechPack USB-C Hub 9-in-1",
+    "description": "Premium 9-in-1 USB-C hub with HDMI 4K output, SD card reader, Ethernet, USB 3.0 ports, and 100W pass-through charging. Essential for laptop users.",
+    "price": 349900,
+    "tags": [
+      "hub",
+      "usb-c",
+      "adapter",
+      "laptop",
+      "dock",
+      "productivity"
+    ],
+    "attributes": {
+      "ports": 9,
+      "hdmi_resolution": "4K60Hz",
+      "power_delivery_watts": 100
+    },
+    "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.6
+  },
+  {
+    "id": "ELEC-018",
+    "category": "electronics",
+    "name": "CoolBreeze Laptop Cooling Pad",
+    "description": "Adjustable laptop cooling pad with 5 silent fans, RGB lighting, and dual USB ports. Keeps your laptop cool during intensive gaming or work sessions.",
+    "price": 179900,
+    "tags": [
+      "cooling",
+      "laptop",
+      "fan",
+      "gaming",
+      "stand",
+      "accessory"
+    ],
+    "attributes": {
+      "fan_count": 5,
+      "max_laptop_size_inches": 17,
+      "usb_ports": 2
+    },
+    "image_url": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.1
+  },
+  {
+    "id": "GROC-001",
+    "category": "groceries",
+    "name": "Himalayan Pink Rock Salt (1kg)",
+    "description": "Unrefined natural Himalayan pink salt, rich in minerals and trace elements. Hand-mined and sun-dried. Perfect for cooking, seasoning, and salt therapy.",
+    "price": 29900,
+    "tags": [
+      "salt",
+      "himalayan",
+      "natural",
+      "mineral",
+      "seasoning",
+      "cooking"
+    ],
+    "attributes": {
+      "weight_grams": 1000,
+      "type": "rock salt",
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "GROC-002",
+    "category": "groceries",
+    "name": "Organic Cold-Pressed Coconut Oil (500ml)",
+    "description": "100% organic virgin coconut oil, cold-pressed from fresh coconuts. Retains natural aroma and nutrients. Ideal for cooking, baking, and skin care.",
+    "price": 44900,
+    "tags": [
+      "oil",
+      "coconut",
+      "organic",
+      "cold-pressed",
+      "cooking",
+      "natural"
+    ],
+    "attributes": {
+      "volume_ml": 500,
+      "type": "virgin",
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.7
+  },
+  {
+    "id": "GROC-003",
+    "category": "groceries",
+    "name": "Premium Basmati Rice (5kg)",
+    "description": "Aged extra-long grain basmati rice with aromatic fragrance. Naturally gluten-free, each grain cooks fluffy and separate. Sourced from the foothills of the Himalayas.",
+    "price": 79900,
+    "tags": [
+      "rice",
+      "basmati",
+      "aged",
+      "premium",
+      "gluten-free",
+      "staple"
+    ],
+    "attributes": {
+      "weight_kg": 5,
+      "grain_length": "extra-long",
+      "dietary": "gluten-free"
+    },
+    "image_url": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.6
+  },
+  {
+    "id": "GROC-004",
+    "category": "groceries",
+    "name": "Artisan Dark Chocolate Bar (72% Cacao)",
+    "description": "Single-origin 72% dark chocolate made from ethically sourced cacao beans. Rich, complex flavor with notes of berry and roasted coffee. No artificial additives.",
+    "price": 34900,
+    "tags": [
+      "chocolate",
+      "dark",
+      "artisan",
+      "cacao",
+      "premium",
+      "snack"
+    ],
+    "attributes": {
+      "weight_grams": 100,
+      "cacao_percent": 72,
+      "dietary": "vegetarian"
+    },
+    "image_url": "https://images.unsplash.com/photo-1606312619070-d5b8bab81889?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "GROC-005",
+    "category": "groceries",
+    "name": "Mixed Dry Fruits & Nuts Gift Box",
+    "description": "Premium assorted box of almonds, cashews, pistachios, walnuts, and dried cranberries. Vacuum-packed for freshness. Great as a healthy snack or festive gift.",
+    "price": 149900,
+    "tags": [
+      "dry-fruits",
+      "nuts",
+      "almonds",
+      "cashews",
+      "healthy",
+      "gift"
+    ],
+    "attributes": {
+      "weight_grams": 750,
+      "items_count": 5,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1599599810694-b5b37304c041?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.6
+  },
+  {
+    "id": "GROC-006",
+    "category": "groceries",
+    "name": "Organic Whole Wheat Flour (2kg)",
+    "description": "Stone-ground organic whole wheat flour (atta) made from MP Sharbati wheat. High fiber, no preservatives. Makes soft rotis and nutritious breads.",
+    "price": 19900,
+    "tags": [
+      "flour",
+      "wheat",
+      "organic",
+      "whole-grain",
+      "atta",
+      "staple"
+    ],
+    "attributes": {
+      "weight_kg": 2,
+      "type": "sharbati",
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1574323347407-f859a7869b95?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GROC-007",
+    "category": "groceries",
+    "name": "Green Tea Collection (50 bags)",
+    "description": "Assorted green tea collection with jasmine, lemon, mint, and tulsi flavors. Rich in antioxidants and naturally low in caffeine. Individually wrapped for freshness.",
+    "price": 39900,
+    "tags": [
+      "tea",
+      "green-tea",
+      "herbal",
+      "antioxidant",
+      "healthy",
+      "beverage"
+    ],
+    "attributes": {
+      "bag_count": 50,
+      "flavors": 4,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1556679343-c7306c1976ad?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GROC-008",
+    "category": "groceries",
+    "name": "Farm Fresh A2 Cow Ghee (1L)",
+    "description": "Traditional bilona-churned A2 cow ghee from grass-fed desi cows. Rich golden color, granular texture, and authentic aroma. No additives or preservatives.",
+    "price": 89900,
+    "tags": [
+      "ghee",
+      "a2",
+      "cow",
+      "traditional",
+      "cooking",
+      "premium"
+    ],
+    "attributes": {
+      "volume_ml": 1000,
+      "type": "bilona",
+      "dietary": "vegetarian"
+    },
+    "image_url": "https://images.unsplash.com/photo-1631209218734-9efb05f82e03?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.8
+  },
+  {
+    "id": "GROC-009",
+    "category": "groceries",
+    "name": "Organic Honey (500g)",
+    "description": "Raw unprocessed organic honey harvested from forest bee colonies. Retains natural enzymes and pollen. Multi-floral with a rich amber color.",
+    "price": 54900,
+    "tags": [
+      "honey",
+      "organic",
+      "raw",
+      "natural",
+      "sweetener",
+      "healthy"
+    ],
+    "attributes": {
+      "weight_grams": 500,
+      "type": "multi-floral",
+      "dietary": "vegetarian"
+    },
+    "image_url": "https://images.unsplash.com/photo-1587049016823-69ef9d68bd44?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "GROC-010",
+    "category": "groceries",
+    "name": "Quinoa Grain (500g)",
+    "description": "Premium white quinoa sourced from organic farms. High in protein, fiber, and all 9 essential amino acids. Cooks in just 15 minutes.",
+    "price": 34900,
+    "tags": [
+      "quinoa",
+      "grain",
+      "protein",
+      "superfood",
+      "organic",
+      "healthy"
+    ],
+    "attributes": {
+      "weight_grams": 500,
+      "protein_per_100g": 14,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.2
+  },
+  {
+    "id": "GROC-011",
+    "category": "groceries",
+    "name": "Extra Virgin Olive Oil (1L)",
+    "description": "Cold-pressed extra virgin olive oil imported from Mediterranean groves. Low acidity, fruity flavor with peppery finish. Ideal for salads and light cooking.",
+    "price": 99900,
+    "tags": [
+      "oil",
+      "olive",
+      "extra-virgin",
+      "imported",
+      "cooking",
+      "mediterranean"
+    ],
+    "attributes": {
+      "volume_ml": 1000,
+      "acidity_percent": 0.3,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.6
+  },
+  {
+    "id": "GROC-012",
+    "category": "groceries",
+    "name": "Masala Chai Spice Mix (200g)",
+    "description": "Authentic blend of cardamom, cinnamon, ginger, cloves, and black pepper. Hand-ground using traditional methods. Makes a perfect cup of masala chai every time.",
+    "price": 24900,
+    "tags": [
+      "spice",
+      "chai",
+      "masala",
+      "traditional",
+      "tea",
+      "aromatic"
+    ],
+    "attributes": {
+      "weight_grams": 200,
+      "ingredients_count": 5,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "GROC-013",
+    "category": "groceries",
+    "name": "Protein Muesli Breakfast Mix (1kg)",
+    "description": "High-protein breakfast muesli with oats, seeds, nuts, and dried fruits. No added sugar, no preservatives. Provides sustained energy throughout the morning.",
+    "price": 59900,
+    "tags": [
+      "muesli",
+      "breakfast",
+      "protein",
+      "oats",
+      "healthy",
+      "cereal"
+    ],
+    "attributes": {
+      "weight_kg": 1,
+      "protein_per_100g": 18,
+      "dietary": "vegetarian"
+    },
+    "image_url": "https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GROC-014",
+    "category": "groceries",
+    "name": "Organic Turmeric Powder (250g)",
+    "description": "High-curcumin organic turmeric powder from Lakadong variety. Deep golden color and earthy aroma. Perfect for cooking, golden milk, and wellness drinks.",
+    "price": 19900,
+    "tags": [
+      "turmeric",
+      "spice",
+      "organic",
+      "curcumin",
+      "cooking",
+      "wellness"
+    ],
+    "attributes": {
+      "weight_grams": 250,
+      "curcumin_percent": 7.5,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1615485500704-8e990f9900f7?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "GROC-015",
+    "category": "groceries",
+    "name": "Peanut Butter Crunchy (1kg)",
+    "description": "All-natural crunchy peanut butter made from roasted peanuts. No added sugar, oil, or salt. High in protein and healthy fats. Great for smoothies and toast.",
+    "price": 44900,
+    "tags": [
+      "peanut-butter",
+      "protein",
+      "natural",
+      "crunchy",
+      "spread",
+      "healthy"
+    ],
+    "attributes": {
+      "weight_kg": 1,
+      "protein_per_100g": 26,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1557800636-894a64c1696f?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "GROC-016",
+    "category": "groceries",
+    "name": "Instant Oats (1.5kg)",
+    "description": "Quick-cooking rolled oats that are ready in 3 minutes. Whole grain, high fiber, and naturally cholesterol-free. Versatile base for breakfast bowls and baking.",
+    "price": 29900,
+    "tags": [
+      "oats",
+      "instant",
+      "breakfast",
+      "whole-grain",
+      "fiber",
+      "quick"
+    ],
+    "attributes": {
+      "weight_kg": 1.5,
+      "fiber_per_100g": 10,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1517093702195-dd6fd6f70c9c?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.2
+  },
+  {
+    "id": "GROC-017",
+    "category": "groceries",
+    "name": "Mixed Seeds Superfood Pack (400g)",
+    "description": "Premium blend of chia, flax, sunflower, pumpkin, and watermelon seeds. Rich in omega-3, fiber, and micronutrients. Perfect topping for salads and smoothie bowls.",
+    "price": 39900,
+    "tags": [
+      "seeds",
+      "superfood",
+      "chia",
+      "flax",
+      "omega-3",
+      "healthy"
+    ],
+    "attributes": {
+      "weight_grams": 400,
+      "seed_types": 5,
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1607638774984-1d6d80ba4b80?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GROC-018",
+    "category": "groceries",
+    "name": "Apple Cider Vinegar with Mother (500ml)",
+    "description": "Raw, unfiltered apple cider vinegar with the mother culture intact. Made from Himalayan apples. Supports digestion and overall wellness.",
+    "price": 34900,
+    "tags": [
+      "vinegar",
+      "apple-cider",
+      "organic",
+      "raw",
+      "wellness",
+      "digestive"
+    ],
+    "attributes": {
+      "volume_ml": 500,
+      "type": "with mother",
+      "dietary": "vegan"
+    },
+    "image_url": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.1
+  },
+  {
+    "id": "FASH-001",
+    "category": "fashion",
+    "name": "Classic Slim Fit Cotton Shirt",
+    "description": "Premium Egyptian cotton slim-fit shirt in crisp white. Features a spread collar, button cuffs, and a gently tapered silhouette. Versatile for office or casual wear.",
+    "price": 179900,
+    "tags": [
+      "shirt",
+      "cotton",
+      "slim-fit",
+      "formal",
+      "white",
+      "office"
+    ],
+    "attributes": {
+      "material": "Egyptian cotton",
+      "fit": "slim",
+      "size_range": "S-XXL"
+    },
+    "image_url": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "FASH-002",
+    "category": "fashion",
+    "name": "Urban Runner Sneakers",
+    "description": "Lightweight running-inspired sneakers with memory foam insole, breathable knit upper, and non-slip rubber sole. Stylish enough for casual outings.",
+    "price": 299900,
+    "tags": [
+      "sneakers",
+      "shoes",
+      "running",
+      "casual",
+      "comfortable",
+      "lightweight"
+    ],
+    "attributes": {
+      "material": "knit mesh",
+      "sole": "rubber",
+      "size_range": "6-12"
+    },
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "FASH-003",
+    "category": "fashion",
+    "name": "Handloom Cotton Kurta",
+    "description": "Traditional handloom cotton kurta in indigo blue with hand-block printed patterns. Comfortable A-line silhouette with side pockets. Celebrates Indian textile heritage.",
+    "price": 149900,
+    "tags": [
+      "kurta",
+      "handloom",
+      "cotton",
+      "traditional",
+      "indian",
+      "ethnic"
+    ],
+    "attributes": {
+      "material": "handloom cotton",
+      "fit": "relaxed",
+      "size_range": "S-XXL"
+    },
+    "image_url": "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.6
+  },
+  {
+    "id": "FASH-004",
+    "category": "fashion",
+    "name": "Premium Leather Belt",
+    "description": "Genuine full-grain leather belt with brushed nickel buckle. Classic design that complements both formal and casual outfits. Available in brown and black.",
+    "price": 129900,
+    "tags": [
+      "belt",
+      "leather",
+      "formal",
+      "accessory",
+      "classic",
+      "premium"
+    ],
+    "attributes": {
+      "material": "full-grain leather",
+      "buckle": "brushed nickel",
+      "size_range": "28-42"
+    },
+    "image_url": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "FASH-005",
+    "category": "fashion",
+    "name": "Merino Wool Scarf",
+    "description": "Ultra-soft merino wool scarf in heather grey. Lightweight yet warm, with a subtle herringbone weave. Perfect for layering in autumn and winter.",
+    "price": 199900,
+    "tags": [
+      "scarf",
+      "wool",
+      "merino",
+      "winter",
+      "warm",
+      "accessory"
+    ],
+    "attributes": {
+      "material": "merino wool",
+      "dimensions_cm": "180x30",
+      "weight_grams": 120
+    },
+    "image_url": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "FASH-006",
+    "category": "fashion",
+    "name": "Stretchable Denim Jeans",
+    "description": "Mid-rise slim-fit jeans with 2% elastane for all-day comfort. Classic indigo wash with fading details. Durable 12oz denim that ages beautifully.",
+    "price": 249900,
+    "tags": [
+      "jeans",
+      "denim",
+      "slim-fit",
+      "stretch",
+      "casual",
+      "everyday"
+    ],
+    "attributes": {
+      "material": "98% cotton, 2% elastane",
+      "fit": "slim",
+      "size_range": "28-38"
+    },
+    "image_url": "https://images.unsplash.com/photo-1542272531-36979f8d8a93?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "FASH-007",
+    "category": "fashion",
+    "name": "Canvas Tote Bag",
+    "description": "Heavy-duty organic cotton canvas tote bag with reinforced handles and interior pocket. Minimalist design with a spacious main compartment. Eco-friendly alternative to plastic.",
+    "price": 79900,
+    "tags": [
+      "bag",
+      "tote",
+      "canvas",
+      "eco-friendly",
+      "casual",
+      "everyday"
+    ],
+    "attributes": {
+      "material": "organic canvas",
+      "capacity_liters": 20,
+      "pockets": 2
+    },
+    "image_url": "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.2
+  },
+  {
+    "id": "FASH-008",
+    "category": "fashion",
+    "name": "Aviator Sunglasses UV400",
+    "description": "Classic aviator sunglasses with polarized UV400 lenses and lightweight metal frame. Reduces glare while maintaining true color perception. Unisex design.",
+    "price": 149900,
+    "tags": [
+      "sunglasses",
+      "aviator",
+      "polarized",
+      "uv-protection",
+      "unisex",
+      "accessory"
+    ],
+    "attributes": {
+      "lens_type": "polarized",
+      "uv_protection": "UV400",
+      "frame_material": "metal"
+    },
+    "image_url": "https://images.unsplash.com/photo-1511499767150-a7a1337112ab?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "FASH-009",
+    "category": "fashion",
+    "name": "Graphic Print Oversized T-Shirt",
+    "description": "Heavyweight 220 GSM oversized t-shirt with original graphic print. Drop-shoulder design and relaxed fit. Premium cotton that gets softer with every wash.",
+    "price": 99900,
+    "tags": [
+      "tshirt",
+      "graphic",
+      "oversized",
+      "casual",
+      "streetwear",
+      "cotton"
+    ],
+    "attributes": {
+      "material": "220 GSM cotton",
+      "fit": "oversized",
+      "size_range": "S-XXL"
+    },
+    "image_url": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.1
+  },
+  {
+    "id": "FASH-010",
+    "category": "fashion",
+    "name": "Chino Trousers Slim",
+    "description": "Tailored slim-fit chino trousers in khaki. Soft brushed cotton twill with just enough stretch. Works equally well with blazers and sneakers.",
+    "price": 199900,
+    "tags": [
+      "trousers",
+      "chino",
+      "slim-fit",
+      "cotton",
+      "smart-casual",
+      "versatile"
+    ],
+    "attributes": {
+      "material": "cotton twill",
+      "fit": "slim",
+      "size_range": "28-38"
+    },
+    "image_url": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "FASH-011",
+    "category": "fashion",
+    "name": "Bamboo Fiber Socks (Pack of 6)",
+    "description": "Ultra-soft bamboo fiber socks with natural antibacterial properties. Moisture-wicking and breathable. Reinforced heel and toe for durability.",
+    "price": 59900,
+    "tags": [
+      "socks",
+      "bamboo",
+      "comfortable",
+      "antibacterial",
+      "everyday",
+      "pack"
+    ],
+    "attributes": {
+      "material": "bamboo fiber",
+      "pack_size": 6,
+      "size_range": "free-size"
+    },
+    "image_url": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.2
+  },
+  {
+    "id": "FASH-012",
+    "category": "fashion",
+    "name": "Quilted Puffer Jacket",
+    "description": "Lightweight quilted puffer jacket with synthetic down fill. Water-resistant shell, stand collar, and zippered pockets. Packs into its own pocket for travel.",
+    "price": 349900,
+    "tags": [
+      "jacket",
+      "puffer",
+      "winter",
+      "warm",
+      "travel",
+      "packable"
+    ],
+    "attributes": {
+      "material": "nylon shell, synthetic fill",
+      "fit": "regular",
+      "size_range": "S-XXL"
+    },
+    "image_url": "https://images.unsplash.com/photo-1544923246-77307dd654cb?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "FASH-013",
+    "category": "fashion",
+    "name": "Leather Crossbody Bag",
+    "description": "Compact genuine leather crossbody bag with adjustable strap. Multiple compartments including a padded phone pocket. Sleek urban design for daily essentials.",
+    "price": 279900,
+    "tags": [
+      "bag",
+      "leather",
+      "crossbody",
+      "compact",
+      "urban",
+      "daily"
+    ],
+    "attributes": {
+      "material": "genuine leather",
+      "compartments": 4,
+      "strap_adjustable": true
+    },
+    "image_url": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "FASH-014",
+    "category": "fashion",
+    "name": "Printed Silk Pocket Square",
+    "description": "Luxurious pure silk pocket square with hand-rolled edges. Vibrant paisley print in jewel tones. Adds a refined finishing touch to any blazer.",
+    "price": 89900,
+    "tags": [
+      "pocket-square",
+      "silk",
+      "formal",
+      "accessory",
+      "luxury",
+      "print"
+    ],
+    "attributes": {
+      "material": "pure silk",
+      "dimensions_cm": "33x33",
+      "pattern": "paisley"
+    },
+    "image_url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.6
+  },
+  {
+    "id": "FASH-015",
+    "category": "fashion",
+    "name": "Athletic Performance Shorts",
+    "description": "Quick-dry athletic shorts with built-in liner, zippered pocket, and reflective accents. 4-way stretch fabric moves with you during any workout.",
+    "price": 129900,
+    "tags": [
+      "shorts",
+      "athletic",
+      "performance",
+      "gym",
+      "quick-dry",
+      "sport"
+    ],
+    "attributes": {
+      "material": "polyester-spandex blend",
+      "fit": "regular",
+      "size_range": "S-XXL"
+    },
+    "image_url": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "FASH-016",
+    "category": "fashion",
+    "name": "Embroidered Pashmina Shawl",
+    "description": "Handcrafted Kashmiri pashmina shawl with intricate needlework embroidery. Exceptionally soft and warm. A timeless statement piece for festive occasions.",
+    "price": 499900,
+    "tags": [
+      "shawl",
+      "pashmina",
+      "embroidered",
+      "kashmiri",
+      "luxury",
+      "handcrafted"
+    ],
+    "attributes": {
+      "material": "pashmina wool",
+      "dimensions_cm": "200x80",
+      "craft": "hand-embroidered"
+    },
+    "image_url": "https://images.unsplash.com/photo-1609357605129-26f69add5d6e?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.8
+  },
+  {
+    "id": "FASH-017",
+    "category": "fashion",
+    "name": "Minimalist Analog Watch",
+    "description": "Clean-dial analog watch with Japanese quartz movement, sapphire crystal glass, and genuine leather strap. 38mm case in brushed steel. Understated elegance.",
+    "price": 399900,
+    "tags": [
+      "watch",
+      "analog",
+      "minimalist",
+      "leather",
+      "quartz",
+      "accessory"
+    ],
+    "attributes": {
+      "case_size_mm": 38,
+      "movement": "Japanese quartz",
+      "water_resistance": "3ATM"
+    },
+    "image_url": "https://images.unsplash.com/photo-1524592094714-0f0028168369?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "FASH-018",
+    "category": "fashion",
+    "name": "Linen Blend Summer Shirt",
+    "description": "Relaxed-fit linen-cotton blend shirt in light olive. Breathable fabric keeps you cool in summer heat. Features a camp collar and coconut shell buttons.",
+    "price": 159900,
+    "tags": [
+      "shirt",
+      "linen",
+      "summer",
+      "casual",
+      "breathable",
+      "relaxed"
+    ],
+    "attributes": {
+      "material": "55% linen, 45% cotton",
+      "fit": "relaxed",
+      "size_range": "S-XXL"
+    },
+    "image_url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GENR-001",
+    "category": "general",
+    "name": "Stainless Steel Water Bottle (750ml)",
+    "description": "Double-walled vacuum insulated water bottle that keeps drinks cold for 24 hours or hot for 12 hours. BPA-free, leak-proof lid, and sweat-free exterior.",
+    "price": 89900,
+    "tags": [
+      "bottle",
+      "stainless-steel",
+      "insulated",
+      "reusable",
+      "eco-friendly",
+      "hydration"
+    ],
+    "attributes": {
+      "capacity_ml": 750,
+      "insulation_hours_cold": 24,
+      "material": "18/8 stainless steel"
+    },
+    "image_url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "GENR-002",
+    "category": "general",
+    "name": "Bamboo Desk Organizer",
+    "description": "Multi-compartment desktop organizer made from sustainable bamboo. Holds pens, phone, sticky notes, and stationery. Clean lines and warm natural finish.",
+    "price": 99900,
+    "tags": [
+      "organizer",
+      "desk",
+      "bamboo",
+      "office",
+      "stationery",
+      "sustainable"
+    ],
+    "attributes": {
+      "material": "bamboo",
+      "compartments": 7,
+      "dimensions_cm": "25x15x12"
+    },
+    "image_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GENR-003",
+    "category": "general",
+    "name": "Scented Soy Candle Set (3-Pack)",
+    "description": "Hand-poured soy wax candles in lavender, vanilla, and eucalyptus. Clean-burning with cotton wicks. Each candle provides 40+ hours of fragrance.",
+    "price": 69900,
+    "tags": [
+      "candle",
+      "soy",
+      "scented",
+      "home-decor",
+      "relaxation",
+      "gift"
+    ],
+    "attributes": {
+      "pack_size": 3,
+      "burn_time_hours": 40,
+      "wax_type": "soy"
+    },
+    "image_url": "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "GENR-004",
+    "category": "general",
+    "name": "Premium Yoga Mat (6mm)",
+    "description": "Non-slip 6mm thick yoga mat with alignment lines. Made from eco-friendly TPE material. Comes with a carrying strap. Perfect for yoga, pilates, and floor exercises.",
+    "price": 179900,
+    "tags": [
+      "yoga",
+      "mat",
+      "fitness",
+      "eco-friendly",
+      "exercise",
+      "wellness"
+    ],
+    "attributes": {
+      "thickness_mm": 6,
+      "material": "TPE",
+      "dimensions_cm": "183x61"
+    },
+    "image_url": "https://images.unsplash.com/photo-1544367590-3af1cd3f59f9?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "GENR-005",
+    "category": "general",
+    "name": "Ceramic Pour-Over Coffee Maker",
+    "description": "Handmade ceramic pour-over coffee dripper with reusable stainless steel filter. Brews a clean, flavorful cup. Minimalist design that doubles as kitchen art.",
+    "price": 149900,
+    "tags": [
+      "coffee",
+      "pour-over",
+      "ceramic",
+      "kitchen",
+      "handmade",
+      "brewing"
+    ],
+    "attributes": {
+      "material": "ceramic",
+      "filter_type": "reusable steel",
+      "capacity_cups": 2
+    },
+    "image_url": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.6
+  },
+  {
+    "id": "GENR-006",
+    "category": "general",
+    "name": "Hardcover Dot Grid Journal",
+    "description": "160-page dot grid journal with 100 GSM acid-free paper. Lay-flat binding, ribbon bookmark, and elastic closure. Perfect for bullet journaling and sketching.",
+    "price": 49900,
+    "tags": [
+      "journal",
+      "notebook",
+      "dot-grid",
+      "stationery",
+      "writing",
+      "planning"
+    ],
+    "attributes": {
+      "pages": 160,
+      "paper_gsm": 100,
+      "size": "A5"
+    },
+    "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "GENR-007",
+    "category": "general",
+    "name": "Resistance Bands Set (5 Levels)",
+    "description": "Set of 5 natural latex resistance bands in progressive levels. Includes carrying bag and exercise guide. Versatile for strength training, rehabilitation, and stretching.",
+    "price": 69900,
+    "tags": [
+      "resistance-bands",
+      "fitness",
+      "exercise",
+      "strength",
+      "home-gym",
+      "portable"
+    ],
+    "attributes": {
+      "levels": 5,
+      "material": "natural latex",
+      "includes": "bag + guide"
+    },
+    "image_url": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.2
+  },
+  {
+    "id": "GENR-008",
+    "category": "general",
+    "name": "Aromatic Essential Oil Diffuser",
+    "description": "Ultrasonic essential oil diffuser with wood-grain finish. Features 7 LED light colors, auto shut-off, and whisper-quiet operation. Creates a spa-like atmosphere at home.",
+    "price": 129900,
+    "tags": [
+      "diffuser",
+      "essential-oil",
+      "aromatherapy",
+      "home-decor",
+      "wellness",
+      "relaxation"
+    ],
+    "attributes": {
+      "capacity_ml": 300,
+      "run_time_hours": 8,
+      "light_colors": 7
+    },
+    "image_url": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GENR-009",
+    "category": "general",
+    "name": "Copper French Press (800ml)",
+    "description": "Elegant copper-finish French press with double-wall insulation and 4-level filtration. Brews rich, full-bodied coffee in 4 minutes. A statement piece for any kitchen.",
+    "price": 199900,
+    "tags": [
+      "coffee",
+      "french-press",
+      "copper",
+      "kitchen",
+      "brewing",
+      "premium"
+    ],
+    "attributes": {
+      "capacity_ml": 800,
+      "material": "stainless steel with copper finish",
+      "filtration_levels": 4
+    },
+    "image_url": "https://images.unsplash.com/photo-1577937927133-66ef06acdf18?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.5
+  },
+  {
+    "id": "GENR-010",
+    "category": "general",
+    "name": "Indoor Herb Garden Kit",
+    "description": "Self-watering indoor herb garden kit with basil, cilantro, and mint pods. Built-in LED grow light with timer. Grow fresh herbs year-round on your countertop.",
+    "price": 249900,
+    "tags": [
+      "garden",
+      "herbs",
+      "indoor",
+      "self-watering",
+      "kitchen",
+      "sustainable"
+    ],
+    "attributes": {
+      "pod_count": 3,
+      "herbs": "basil, cilantro, mint",
+      "light_type": "LED grow"
+    },
+    "image_url": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  },
+  {
+    "id": "GENR-011",
+    "category": "general",
+    "name": "Microfiber Cleaning Cloth Set (12-Pack)",
+    "description": "Ultra-absorbent microfiber cloths for streak-free cleaning. Reusable and machine-washable. Works on glass, electronics, kitchen surfaces, and vehicles.",
+    "price": 39900,
+    "tags": [
+      "cleaning",
+      "microfiber",
+      "reusable",
+      "household",
+      "eco-friendly",
+      "multi-use"
+    ],
+    "attributes": {
+      "pack_size": 12,
+      "material": "80% polyester, 20% polyamide",
+      "dimensions_cm": "30x30"
+    },
+    "image_url": "https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.1
+  },
+  {
+    "id": "GENR-012",
+    "category": "general",
+    "name": "Cast Iron Skillet (10-inch)",
+    "description": "Pre-seasoned cast iron skillet with helper handle. Even heat distribution for perfect searing. Oven-safe to 500°F. Gets better with every use.",
+    "price": 179900,
+    "tags": [
+      "skillet",
+      "cast-iron",
+      "cookware",
+      "kitchen",
+      "pre-seasoned",
+      "durable"
+    ],
+    "attributes": {
+      "diameter_inches": 10,
+      "material": "cast iron",
+      "oven_safe_f": 500
+    },
+    "image_url": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.7
+  },
+  {
+    "id": "GENR-013",
+    "category": "general",
+    "name": "Bamboo Cutting Board Set",
+    "description": "Set of 3 bamboo cutting boards in graduated sizes. Naturally antimicrobial, knife-friendly, and easy to clean. Deep juice grooves prevent spills.",
+    "price": 89900,
+    "tags": [
+      "cutting-board",
+      "bamboo",
+      "kitchen",
+      "set",
+      "sustainable",
+      "cooking"
+    ],
+    "attributes": {
+      "pack_size": 3,
+      "material": "moso bamboo",
+      "sizes": "S, M, L"
+    },
+    "image_url": "https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GENR-014",
+    "category": "general",
+    "name": "LED Reading Book Light",
+    "description": "Rechargeable clip-on book light with warm and cool LED modes. Flexible gooseneck, 3 brightness levels, and 20-hour battery. Perfect for bedtime reading.",
+    "price": 34900,
+    "tags": [
+      "book-light",
+      "led",
+      "reading",
+      "rechargeable",
+      "portable",
+      "bedtime"
+    ],
+    "attributes": {
+      "modes": 2,
+      "brightness_levels": 3,
+      "battery_life_hours": 20
+    },
+    "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.2
+  },
+  {
+    "id": "GENR-015",
+    "category": "general",
+    "name": "Travel Toiletry Organizer Bag",
+    "description": "Waterproof hanging toiletry bag with multiple compartments and a built-in mirror. Durable YKK zippers and a hook for hanging. Folds flat when not in use.",
+    "price": 69900,
+    "tags": [
+      "travel",
+      "toiletry",
+      "organizer",
+      "bag",
+      "waterproof",
+      "portable"
+    ],
+    "attributes": {
+      "material": "waterproof nylon",
+      "compartments": 6,
+      "mirror": true
+    },
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.3
+  },
+  {
+    "id": "GENR-016",
+    "category": "general",
+    "name": "Adjustable Laptop Stand",
+    "description": "Aluminum alloy laptop stand with 6 adjustable height angles. Foldable and portable design. Improves posture and promotes airflow to prevent overheating.",
+    "price": 149900,
+    "tags": [
+      "laptop-stand",
+      "ergonomic",
+      "aluminum",
+      "adjustable",
+      "office",
+      "portable"
+    ],
+    "attributes": {
+      "material": "aluminum alloy",
+      "angles": 6,
+      "max_laptop_size_inches": 17
+    },
+    "image_url": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.4
+  }
+]

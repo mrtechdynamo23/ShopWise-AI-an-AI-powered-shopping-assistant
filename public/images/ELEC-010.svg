@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="studioGrad-ELEC-010" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8" />
+      <stop offset="50%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Surface Backdrop -->
+  <rect width="600" height="450" fill="url(#studioGrad-ELEC-010)" />
+  
+  <!-- Subtle Studio Spotlight -->
+  <ellipse cx="300" cy="180" rx="200" ry="140" fill="#60a5fa" opacity="0.12" />
+
+  <!-- Floor Reflection Shadow -->
+  <ellipse cx="300" cy="275" rx="140" ry="22" fill="#000000" opacity="0.4" filter="url(#softShadow)" />
+
+  <!-- Vector Product Illustration (NO EMOJIS) -->
+  <g filter="url(#softShadow)">
+    
+      <g transform="translate(300, 175)">
+        <rect x="-90" y="-70" width="180" height="140" rx="20" fill="rgba(255,255,255,0.12)" stroke="#60a5fa" stroke-width="3"/>
+        <circle cx="0" cy="-10" r="45" fill="#60a5fa" opacity="0.3"/>
+        <path d="M -40 25 L 40 25 L 25 45 L -25 45 Z" fill="#60a5fa"/>
+        <circle cx="0" cy="-10" r="28" fill="#ffffff" opacity="0.9"/>
+        <path d="M -12 -10 L 12 -10 M 0 -22 L 0 2" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+      </g>
+  </g>
+
+  <!-- Category Tag -->
+  <rect x="220" y="28" width="160" height="28" rx="14" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" />
+  <text x="300" y="47" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#ffffff" letter-spacing="2" text-anchor="middle">ELECTRONICS</text>
+
+  <!-- Bottom Title Banner -->
+  <rect x="30" y="325" width="540" height="95" rx="16" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1.5" />
+  <text x="300" y="362" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">PixelPad 10&quot;</text>
+  <text x="300" y="392" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#60a5fa" text-anchor="middle">Drawing Tablet</text>
+</svg>
